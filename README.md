@@ -4,7 +4,7 @@ Site oficial da marca CSLLABS, publicado com GitHub Pages em **csllabs.com**.
 
 O site é uma estação de trem futurista em 2D: o visitante vê o trem chegando à plataforma, embarca, e dentro do vagão usa o mapa da linha para viajar entre as estações (Home, About, Developments e Contact; a estação Videos está desligada até existir o primeiro vídeo). Cada estação é uma seção do site. Não há dependências nem etapa de build: são apenas arquivos estáticos.
 
-Versão atual: **2.9.0** (veja o [CHANGELOG](CHANGELOG.md)).
+Versão atual: **2.10.0** (veja o [CHANGELOG](CHANGELOG.md)).
 
 ## Estrutura
 
@@ -26,7 +26,7 @@ docs/                      documentação (domínio/DNS e como publicar)
 
 - **Mudar o texto de uma estação:** `index.html`, procure o comentário `STATION 0X` e edite o bloco `<article class="card">`.
 - **Adicionar ou editar uma tecnologia em Developments:** `index.html`, procure o comentário `TECHNOLOGIES`. Cada tecnologia é um bloco `<div class="tech">`: copie um, troque a cor (`--t`), o ícone, o nome, o texto e as etiquetas.
-- **Adicionar um projeto Salesforce:** abra `salesforce.html`, copie o bloco `<article class="door">` inteiro (comentário `PROJECT 01`), troque o número, o nome, a descrição, o `owner/repositório`, as etiquetas e o link do GitHub (`href`). Cada projeto novo ocupa uma "porta" do corredor; a porta lacrada (Project 03) pode ser apagada ou virar um projeto real.
+- **Adicionar um projeto Salesforce:** abra `salesforce.html`, copie o bloco `<article class="door">` inteiro (comentário `PROJECT 01`), troque o número, o nome, a descrição, o `owner/repositório`, as etiquetas e o link do GitHub (`href`). Cada projeto novo ocupa uma "porta" do corredor; a porta lacrada (Project 04) pode ser apagada ou virar um projeto real.
 - **Trocar o e-mail de contato:** `js/app.js`, linha `var CONTACT_EMAIL`.
 - **Trocar o logo:** substitua `img/logo.png` por outro arquivo com o mesmo nome.
 - **Mudar nome ou cor de uma estação no mapa:** `js/app.js`, lista `STATIONS`.

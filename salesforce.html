@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Salesforce Projects — CSLLABS</title>
-<meta name="description" content="Salesforce projects by CSLLABS. Org Assessment: Claude Code subagents check a Salesforce org against business requirements, with evidence and read-only guardrails. DigiLibrary: a digital library app built with Apex.">
+<meta name="description" content="Salesforce projects by CSLLABS. Org Assessment: Claude Code subagents check a Salesforce org against business requirements, with evidence and read-only guardrails. Salesforce ↔ AWS Order Events: a won opportunity becomes an order in an ERP on AWS, event-driven and built as code. DigiLibrary: a digital library app built with Apex.">
 <meta name="theme-color" content="#05030a">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://csllabs.com/salesforce.html">
@@ -41,7 +41,7 @@
     <div class="sign">
       <p class="eyebrow">Concourse · Level S</p>
       <h1>Salesforce Projects</h1>
-      <p class="lead">Every door leads to a project on the Salesforce platform. Step through to read the code on GitHub.</p>
+      <p class="lead">Every door leads to a project built on the Salesforce platform, some of them reaching out to AWS. Step through to read the code on GitHub.</p>
     </div>
 
     <!-- The hall: one <article class="door"> per project. -->
@@ -98,8 +98,54 @@
         <div class="no">Project 02</div>
         <div class="frame">
           <div class="screen">
+            <p class="kind">Salesforce · AWS · Terraform · GitHub Actions</p>
+            <h2 id="p2">Salesforce ↔ AWS Order Events</h2>
+            <p class="desc">When a deal is won in Salesforce, an order is created in an ERP running on AWS, and the order number comes back to the opportunity. Event-driven from end to end: no polling, no middleware server, and every piece of infrastructure written as code.</p>
+
+            <h3 class="sub">What it does</h3>
+            <ul class="feats">
+              <li><b>Publish</b> a platform event when an opportunity is closed as won; the opportunity shows the order as Pending.</li>
+              <li><b>Relay</b> the event to Amazon EventBridge with Event Relay, through a queue whose dead-letter queue absorbs retries.</li>
+              <li><b>Create</b> the order in a Python Lambda, after checking the event against a shared contract: exactly once, even when the event arrives twice.</li>
+              <li><b>Answer</b> through the Salesforce API: the opportunity shows Created with the order number, or Rejected with the reason.</li>
+            </ul>
+
+            <h3 class="sub">Guardrails, enforced by code</h3>
+            <ul class="feats">
+              <li><b>Contracts first.</b> JSON Schemas define both events, and the Apex and Python tests are written against them.</li>
+              <li><b>Least privilege.</b> The integration user has an API-only licence and can only publish the answer event; each AWS role names its resources one by one.</li>
+              <li><b>No keys.</b> GitHub Actions reaches AWS through OIDC, trusted only for this repository; secrets never pass through Terraform or the logs.</li>
+              <li><b>A person approves.</b> A pull request shows the plan, and changes reach AWS only after the merge and an approval. A Claude Code hook stops the agent from applying, deploying without tests or reading secrets.</li>
+            </ul>
+
+            <h3 class="sub">Under the hood</h3>
+            <ul class="feats">
+              <li>Terraform for the AWS side, Salesforce DX for the org side, in one repository.</li>
+              <li>Every pull request runs over 160 automated tests, Checkov, gitleaks and a Terraform plan.</li>
+              <li>Proven on a real org: a won opportunity received order ORD-2026-000002, and one without an amount was rejected with the reason.</li>
+              <li>Next: a failure drill, from the dead-letter queue to the alarm and the replay.</li>
+            </ul>
+
+            <p class="repo"><span class="sr">Repository: </span>csilva86/salesforce-aws-order-events</p>
+            <ul class="chips" aria-label="Technologies">
+              <li>Salesforce</li><li>Platform Events</li><li>Event Relay</li><li>Amazon EventBridge</li><li>AWS Lambda</li><li>DynamoDB</li><li>Terraform</li><li>GitHub Actions</li>
+            </ul>
+            <a class="cta" href="https://github.com/csilva86/salesforce-aws-order-events" target="_blank" rel="noopener noreferrer">
+              <span>View on GitHub<span class="sr"> (opens in a new tab)</span></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <div class="leaf l" aria-hidden="true"></div><div class="leaf r" aria-hidden="true"></div>
+        </div>
+      </article>
+
+      <!-- ===== PROJECT 03 ===== -->
+      <article class="door wide" aria-labelledby="p3">
+        <div class="no">Project 03</div>
+        <div class="frame">
+          <div class="screen">
             <p class="kind">Salesforce · Apex · GitHub</p>
-            <h2 id="p2">DigiLibrary</h2>
+            <h2 id="p3">DigiLibrary</h2>
             <p class="desc">A Salesforce app for managing a corporate digital library: which books exist, how many copies are available and who has one on loan. Built for an Apex developer challenge, with an extra integration with the public Open Library API.</p>
 
             <h3 class="sub">What it does</h3>
@@ -133,7 +179,7 @@
 
       <!-- ===== sealed doors: projects still to come (delete them or turn them into real projects) ===== -->
       <div class="door sealed" aria-hidden="true">
-        <div class="no">Project 03</div>
+        <div class="no">Project 04</div>
         <div class="frame"><div class="screen"><p class="kind">Next project</p><i class="redact" style="width:62%"></i><i class="redact" style="width:80%"></i><i class="redact" style="width:44%"></i></div>
           <div class="leaf l"></div><div class="leaf r"></div></div>
       </div>

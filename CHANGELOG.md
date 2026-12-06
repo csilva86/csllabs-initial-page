@@ -2,6 +2,21 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões numeradas como `MAIOR.MENOR.CORREÇÃO`.
 
+## [2.10.0] — 06/12/2026
+
+Novo projeto no portfólio: **Salesforce ↔ AWS Order Events**.
+
+### Adicionado
+- **Salesforce ↔ AWS Order Events** em `salesforce.html`, como Project 02: o fluxo (publicar, retransmitir, criar, responder), os guardrails aplicados por código, o que há por trás, o próximo passo e o link para `csilva86/salesforce-aws-order-events` no GitHub.
+
+### Alterado
+- **DigiLibrary** passa a ser o Project 03, e a porta lacrada vira o Project 04.
+- **Developments:** o cartão da AWS ganha texto e etiquetas reais e vira um link para o corredor de projetos ("See the integration"), como o cartão do Salesforce. O cartão do Claude Code cita a integração.
+- Texto de abertura e descrição (`meta description`) do `salesforce.html` incluem o novo projeto.
+
+### Técnico
+- Nenhuma mudança em CSS ou JS: os números `?v=` continuam os mesmos. O cartão da AWS usa as classes `tech-link` e `go` que já existiam.
+
 ## [2.9.0] — 24/11/2026
 
 Novo projeto no portfólio: **Org Assessment** (Salesforce × Claude Code).
