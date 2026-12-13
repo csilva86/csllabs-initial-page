@@ -2,6 +2,20 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões numeradas como `MAIOR.MENOR.CORREÇÃO`.
 
+## [2.11.0] — 13/12/2026
+
+Novo corredor no portfólio: **Solidity Projects**, com o **Milestone Escrow**.
+
+### Adicionado
+- **`solidity.html`:** corredor "Solidity Projects" (mesmo visual do corredor Salesforce), com o **Milestone Escrow** como Project 01: o que faz, os guardrails aplicados por código, o que há por trás e dois links (GitHub e o contrato na Sepolia, no Etherscan). Uma porta lacrada fica como Project 02.
+
+### Alterado
+- **Developments:** o cartão do Solidity ganha texto e etiquetas reais e vira um link para o novo corredor ("See the escrow"), como os cartões do Salesforce e da AWS. O cartão do Claude Code cita o escrow.
+- **Sem JavaScript:** a página também mostra o link dos projetos Solidity.
+
+### Técnico
+- Nenhuma mudança em CSS ou JS: os números `?v=` continuam os mesmos. Os dois botões do projeto ficam lado a lado com um `div` de estilo próprio, sem classe nova.
+
 ## [2.10.0] — 06/12/2026
 
 Novo projeto no portfólio: **Salesforce ↔ AWS Order Events**.
