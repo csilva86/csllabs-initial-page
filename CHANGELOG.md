@@ -2,6 +2,21 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões numeradas como `MAIOR.MENOR.CORREÇÃO`.
 
+## [2.12.0] — 18/12/2026
+
+Novo projeto no portfólio: **Salesforce Dev Pipeline** (Salesforce × Claude Code).
+
+### Adicionado
+- **Salesforce Dev Pipeline** em `salesforce.html`, como Project 02, logo depois do Org Assessment (um encontra a lacuna, o outro a constrói): o que faz (triagem, plano, construção, revisão, validação e ciclo fechado), os guardrails aplicados por código, o que há por trás e o link para `csilva86/salesforce-dev-pipeline` no GitHub.
+
+### Alterado
+- **Salesforce ↔ AWS Order Events** passa a ser o Project 03, **DigiLibrary** o Project 04 e a porta lacrada o Project 05.
+- Texto de abertura e descrição (`meta description`) do `salesforce.html` incluem o pipeline.
+- **Developments:** o cartão do Claude Code cita o pipeline; o rótulo de acessibilidade do cartão da AWS aponta para o Project 03.
+
+### Técnico
+- Nenhuma mudança em CSS ou JS: os números `?v=` continuam os mesmos.
+
 ## [2.11.0] — 13/12/2026
 
 Novo corredor no portfólio: **Solidity Projects**, com o **Milestone Escrow**.
