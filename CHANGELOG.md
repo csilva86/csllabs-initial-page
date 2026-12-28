@@ -2,6 +2,21 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões numeradas como `MAIOR.MENOR.CORREÇÃO`.
 
+## [2.13.0] — 28/12/2026
+
+Novo projeto no portfólio: **Agentforce Account Assistant** (Salesforce × Agentforce × Claude Code).
+
+### Adicionado
+- **Agentforce Account Assistant** em `salesforce.html`, como Project 03, logo depois do pipeline (que construiu as ações em Apex do agente): o que faz (buscar, resumir, explicar o Rating e criar follow-up depois de um "sim"), os guardrails aplicados por código, o que há por trás e o link para `csilva86/agentforce-account-assistant` no GitHub.
+
+### Alterado
+- **Salesforce ↔ AWS Order Events** passa a ser o Project 04, **DigiLibrary** o Project 05 e a porta lacrada o Project 06.
+- Descrição (`meta description`) do `salesforce.html` inclui o agente.
+- **Developments:** o cartão do Salesforce cita agentes Agentforce (nova etiqueta "Agentforce"); o cartão do Claude Code cita as ações do agente; o rótulo de acessibilidade do cartão da AWS aponta para o Project 04.
+
+### Técnico
+- Nenhuma mudança em CSS ou JS: os números `?v=` continuam os mesmos.
+
 ## [2.12.0] — 18/12/2026
 
 Novo projeto no portfólio: **Salesforce Dev Pipeline** (Salesforce × Claude Code).

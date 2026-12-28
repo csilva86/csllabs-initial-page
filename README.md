@@ -4,7 +4,7 @@ Site oficial da marca CSLLABS, publicado com GitHub Pages em **csllabs.com**.
 
 O site é uma estação de trem futurista em 2D: o visitante vê o trem chegando à plataforma, embarca, e dentro do vagão usa o mapa da linha para viajar entre as estações (Home, About, Developments e Contact; a estação Videos está desligada até existir o primeiro vídeo). Cada estação é uma seção do site. Não há dependências nem etapa de build: são apenas arquivos estáticos.
 
-Versão atual: **2.12.0** (veja o [CHANGELOG](CHANGELOG.md)).
+Versão atual: **2.13.0** (veja o [CHANGELOG](CHANGELOG.md)).
 
 ## Estrutura
 
